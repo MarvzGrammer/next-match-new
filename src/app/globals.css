@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* Ensure this path correctly reaches node_modules from src/app/globals.css */
+@source "../../node_modules/@heroui/theme/dist/**/*.{js,ts,jsx,tsx}";
+
+/* Add the HeroUI plugin if you created a hero.ts file */
+@plugin "./hero.ts"; 
